@@ -58,3 +58,7 @@ A **development pilot** covered **12,027 indexed lines across 2 repositories and
 **2M+ LOC, 10+ repositories, 0.61→0.83 MRR, and 38-second fleet updates have not been demonstrated.** See the measured report before quoting performance figures.
 
 Share the [live app link](https://codeatlas-rag.onrender.com) for a portfolio or LinkedIn project; link the active source branch for implementation details.
+
+## Author
+
+Built by [Prithvi Halagere Lokesha](https://prithvihl.github.io) · [GitHub](https://github.com/PrithviHL) · [LinkedIn](https://www.linkedin.com/in/prithvihl/)
